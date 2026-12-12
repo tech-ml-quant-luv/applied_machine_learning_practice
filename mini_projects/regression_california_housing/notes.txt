@@ -1,0 +1,7 @@
+
+We can see that the total bedrooms is the only column that has some na's. And all the numbers are positive as they should be.
+
+To solve it, we have few options:
+- If the count is really low, completely remove those items. That depends on how much proportion of null values are of total values. Lets take a rule of thumb that it should be less than 2%
+- Fill them with mean , median as imputation, this will be arbitrary
+- Find if we can create those missing values by combining one or more features
