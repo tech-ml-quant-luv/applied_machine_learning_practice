@@ -5,3 +5,7 @@ To solve it, we have few options:
 - If the count is really low, completely remove those items. That depends on how much proportion of null values are of total values. Lets take a rule of thumb that it should be less than 2%
 - Fill them with mean , median as imputation, this will be arbitrary
 - Find if we can create those missing values by combining one or more features
+
+Target cap:
+- median_house_value is capped at 500,001 (censored, ~4.6% of train). True values above it are unknown.
+- Decision: remove capped rows from both train and test. The model only covers blocks under 500k.
