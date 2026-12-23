@@ -28,6 +28,8 @@ htmlcov/
 # Data
 /data/
 /datasets/
+*.parquet
+*.csv
 
 # Model weights and checkpoints
 /models/
